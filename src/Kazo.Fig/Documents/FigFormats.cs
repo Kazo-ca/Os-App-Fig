@@ -26,11 +26,11 @@ public static class FigFormats
     public static CraftDocumentFormats Formats { get; } = new(
     [
         // Default app (open and edit): the design files (Q2 = A).
-        new(".figcraft", "application/x-figcraft", IsDefault: true, IsCopy: false),
-        new(".fig", "application/x-fig", IsDefault: true, IsCopy: false),
-        new(".sketch", "application/x-sketch", IsDefault: true, IsCopy: false),
-        new(".penpot", "application/x-penpot", IsDefault: true, IsCopy: false),
-        new(".jam", "application/x-jam", IsDefault: true, IsCopy: false),
+        new(".figcraft", "application/x-figcraft", IsDefault: true, IsCopy: false) { Icon = "icons/files/figcraft.svg" },
+        new(".fig", "application/x-fig", IsDefault: true, IsCopy: false) { Icon = "icons/files/fig.svg" },
+        new(".sketch", "application/x-sketch", IsDefault: true, IsCopy: false) { Icon = "icons/files/sketch.svg" },
+        new(".penpot", "application/x-penpot", IsDefault: true, IsCopy: false) { Icon = "icons/files/penpot.svg" },
+        new(".jam", "application/x-jam", IsDefault: true, IsCopy: false) { Icon = "icons/files/jam.svg" },
 
         // "Open with" only: another app stays their default (Q2 = A). FigCraft also exports some of
         // them as copies; IsDesignSave tells a copy from the design.
