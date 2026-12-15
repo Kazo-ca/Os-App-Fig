@@ -2,6 +2,11 @@
   "appId": "ca.kazo.fig",
   "versions": [
     {
+      "version": "0.2.4-beta.1",
+      "path": "0.2.4-beta.1/ca.kazo.fig-0.2.4-beta.1.kazoapp",
+      "sha256": "4c4aa10a247ab3a3000b4e52d431a6af30f257f68c879209f91f2587fdb2ae50"
+    },
+    {
       "version": "0.2.3",
       "path": "0.2.3/ca.kazo.fig-0.2.3.kazoapp",
       "sha256": "6c9d9481e583f97d6dc006cd936dff0f72b96a4a6a6e974945abc4288e22e3f8"
