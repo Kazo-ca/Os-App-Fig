@@ -4,7 +4,7 @@
 
 Kazo Fig is under the MIT license ([LICENSE](LICENSE)). Its C# code, its iframe page
 (`src/Kazo.Fig/wwwroot/host/`) and its icon (`src/Kazo.Fig/wwwroot/icons/app.svg`,
-`store/icon.png`) are this repository's own work. The iframe proxy it uses (`craft-proxy.js`)
+`store/icon.png`, document icons `src/Kazo.Fig/wwwroot/icons/files/`) are this repository's own work. The iframe proxy it uses (`craft-proxy.js`)
 belongs to Kazo OS (`Kazo.Os.AppSdk.Craft`, MIT).
 
 It bundles one third-party work, **FigCraft**, which brings its own third-party material.
